@@ -17,7 +17,7 @@
     "svelte-loader": "github:sveltejs/svelte-loader",
     "webpack": "^5.16.0",
     "webpack-cli": "^4.4.0",
-    "webpack-dev-server": "^3.11.2"
+    "webpack-dev-server": "^5.2.6"
   },
   "dependencies": {
     "buffer": "^6.0.3",
@@ -32,6 +32,6 @@
     "numpy-parser": "^1.2.3",
     "pako": "^2.0.3",
     "path": "^0.12.7",
-    "svelte": "^3.31.2"
+    "svelte": "^5.55.7"
   }
 }
